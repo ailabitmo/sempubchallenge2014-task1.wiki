@@ -7,7 +7,6 @@ To represent resources, such as authors, papers, workshops and etc. we try to us
  * etc.
 
 ## Workshop
-The fixed part of the schema:
 ```
 <...> a bibo:Workshop ;
       rdfs:label "..."^^xsd:string ;
@@ -39,5 +38,18 @@ otherwise.
       rdfs:seeAlso <..what?..> .
 ```
 ## Paper
+```
+<...> a swrc:InProceedings, foaf:Document ;
+      bibo:numPages "..."^^xsd:integer ;
+      dcterms:partOf <...what?...> ;
+      foaf:homepage "..."^^xsd:anyURI ;
+      dc:title "..."^^xsd:string .
+```
+if a paper is invited one, then 
+```
+      a swc:InvitedPaper
+```
+is added.
+
 ## Author
 ## Editor
