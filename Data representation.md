@@ -8,6 +8,26 @@ To represent resources, such as authors, papers, workshops and etc. we try to us
 
 # Schema for each type of resources
 ## Workshop
+The fixed part of the schema:
+```
+<...> a bibo:Workshop ;
+      rdfs:label "..."^^xsd:string ;
+      bibo:shortTitle "..."^^xsd:string .;
+      swrc:edition "..."^^xsd:integer ;
+      rdfs:seeAlso <...workshop URI...> ;
+      swc:isSubEventOf <...conference URI...> .
+```
+Date of workshop will be encode by
+```
+      timeline:beginsAtDateTime "..."^xsd:date ;
+      timeline:endsAtDateTime "..."^^xsd:date . 
+```
+if it took more than one day or
+```
+      timeline:atDate "..."^^xsd:date .
+```
+otherwise.
+
 ## Proceedings
 ## Paper
 ## Author
