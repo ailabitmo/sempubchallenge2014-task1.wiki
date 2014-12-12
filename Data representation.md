@@ -6,7 +6,6 @@ To represent resources, such as authors, papers, workshops and etc. we try to us
  * Friend of a Friend (FOAF), URI: http://xmlns.com/foaf/0.1/
  * etc.
 
-# Schema for each type of resources
 ## Workshop
 The fixed part of the schema:
 ```
@@ -29,6 +28,16 @@ if it took more than one day or
 otherwise.
 
 ## Proceedings
+```
+<...> a swrc:Proceedings ;
+      foaf:homepage "..."^^xsd:anyURI ;
+      dcterms:issued "..."^^xsd:date ;
+      bibo:presentedAt <...workshop URI...> ;
+      swrc:editor <...editor URI...> ;
+      dcterms:hasPart <...paper URI...> ;
+      dc:title "..."^^xsd:string ;
+      rdfs:seeAlso <..what?..> .
+```
 ## Paper
 ## Author
 ## Editor
