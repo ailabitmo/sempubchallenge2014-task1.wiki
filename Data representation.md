@@ -51,5 +51,9 @@ if a paper is invited one, then
 ```
 is added.
 
-## Author
-## Editor
+## Person
+```
+<...> a foaf:Agent ;
+      foaf:name "..."^^xsd:string ;
+      dc:creator <...paper URI...>, <...workshop URI...> .
+```
