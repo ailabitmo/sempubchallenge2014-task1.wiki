@@ -4,5 +4,6 @@ This is repository contains source code of the solution for Task 1 of [Semantic 
 
 ### Table of content
 * [[Data representation]]
+* [[How to construct the DBpedia dumps]]
 * [[Queries]]
 * [[List of volumes for manual check]]
