@@ -47,7 +47,7 @@ Prefixes that are used in the queries:
         <http://ceur-ws.org/Vol-994/>
       } .
       ?pub dcterms:partOf ?proc .
-      ?creator dc:creator ?pub ;
+      ?creator foaf:made ?pub ;
                foaf:name ?creator_name .
     }
 
@@ -155,7 +155,7 @@ Prefixes that are used in the queries:
         ?pub a foaf:Document ;
              dcterms:partOf ?proc .
         ?author a foaf:Agent ;
-                dc:creator ?pub ;
+                foaf:made ?pub ;
                 foaf:name ?author_name .
         FILTER(REGEX(?author_name, CONCAT(".*", REPLACE(?editor_name, "[. ']+", ".*"), ".*"), "i")) .
     }
@@ -170,7 +170,7 @@ Prefixes that are used in the queries:
       }
       ?proc dcterms:hasPart ?pub .
       ?pub a swc:InvitedPaper .
-      ?author dc:creator ?pub ;
+      ?author foaf:made ?pub ;
               foaf:name ?author_name .
     }
 
