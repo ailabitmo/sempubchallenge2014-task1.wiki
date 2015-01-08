@@ -32,10 +32,11 @@ otherwise.
       foaf:homepage "..."^^xsd:anyURI ;
       dcterms:issued "..."^^xsd:date ;
       bibo:presentedAt <...workshop URI...> ;
-      swrc:editor <...editor URI...> ;
+      swrc:editor <...person URI...> ;
+      foaf:maker <...person URI...> ;
       dcterms:hasPart <...paper URI...> ;
       dc:title "..."^^xsd:string ;
-      rdfs:seeAlso <..what?..> .
+      rdfs:seeAlso <...another proceedings URI...> .
 ```
 ## Paper
 ```
@@ -43,6 +44,8 @@ otherwise.
       bibo:numPages "..."^^xsd:integer ;
       dcterms:partOf <...what?...> ;
       foaf:homepage "..."^^xsd:anyURI ;
+      dc:creator <...person URI...> ;
+      foaf:maker <...person URI...> ;
       dc:title "..."^^xsd:string .
 ```
 if a paper is invited one, then 
@@ -55,5 +58,5 @@ is added.
 ```
 <...> a foaf:Agent ;
       foaf:name "..."^^xsd:string ;
-      dc:creator <...paper URI...>, <...workshop URI...> .
+      foaf:made <...paper URI...>, <...workshop URI...> .
 ```
